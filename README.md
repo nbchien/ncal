@@ -9,9 +9,9 @@ Ncal là công cụ giải hệ phương trình phi tuyến kỹ thuật mã ngu
 ## 1. Cài đặt và Khởi chạy
 
 ### Sử dụng Bản phát hành Đóng gói sẵn (Windows Standalone)
-1. Tải gói nén chính thức **[Ncal-windows.zip](https://github.com/nbchien/ncal/releases/download/v5.0-beta.3.2/Ncal-windows.zip)** (~111MB). Phiên bản mới nhất là phiên bản v5.0.3 update 1.
+1. Tải gói nén chính thức **[Ncal-windows.zip](https://github.com/nbchien/ncal/releases/download/v5.0-beta.4.0/Ncal.zip)** (~111MB). Phiên bản mới nhất là phiên bản v5.0.4.
 2. Giải nén và nhấp đúp vào **`Ncal.exe`** để khởi chạy ngay lập tức.
-3. **Giao diện & Taskbar Icon**: Ứng dụng đã được đăng ký mã định danh Windows `AppUserModelID` (`smartair.ncal.equation_solver.5.0.3`).
+3. **Giao diện & Taskbar Icon**: Ứng dụng đã được đăng ký mã định danh Windows `AppUserModelID` (`smartair.ncal.equation_solver.5.0.4`).
 4. Tải thư viện example để xem các ví dụ mẫu.
 
 #### Mã băm xác thực (Checksums SHA-256):
