@@ -1,4 +1,4 @@
-# Ncal — Bộ giải hệ phương trình kỹ thuật (Beta 5.0.3 update 1)
+# Ncal — Bộ giải hệ phương trình kỹ thuật (Beta 5.0.4 update 25/11/2026)
 
 <img width="2877" height="1718" alt="image" src="https://github.com/user-attachments/assets/76efaa0f-4aa2-4136-a576-317308318bb0" />
 
