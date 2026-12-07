@@ -13,6 +13,7 @@ Ncal là công cụ giải hệ phương trình phi tuyến kỹ thuật mã ngu
 2. Giải nén và nhấp đúp vào **`Ncal.exe`** để khởi chạy ngay lập tức.
 3. **Giao diện & Taskbar Icon**: Ứng dụng đã được đăng ký mã định danh Windows `AppUserModelID` (`smartair.ncal.equation_solver.5.0.4`).
 4. Tải thư viện example để xem các ví dụ mẫu.
+5. Hướng dẫn trên Youtube: **[Youtube](https://youtu.be/W05RZDKjO8o)**
 
 #### Mã băm xác thực (Checksums SHA-256):
 - **Tệp nén `Ncal-windows.zip`**:
