@@ -16,7 +16,7 @@ Ncal là công cụ giải hệ phương trình phi tuyến kỹ thuật mã ngu
 
 #### Mã băm xác thực (Checksums SHA-256):
 - **Tệp nén `Ncal-windows.zip`**:
-  `25a29eb0b6be3a3771d5bad1b728150fadbc0f45b999653430bcc964ed008907`
+  `f4b0884aa581da2817fd0f940447e0aada1a19a1b932c908ea0e7d6e5498a6d9`
 - **Tệp thực thi `Ncal-Setup.exe`**:
   `2d09162106b0817b1972708381b5bee01c298449ad7bf511b3f681eef581a39a`
 
